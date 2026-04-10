@@ -1,0 +1,7 @@
+## Copy this file to local.properties and fill values
+sdk.dir=/Users/you/Library/Android/sdk
+YANDEX_DISK_TOKEN=your_yandex_disk_oauth_token
+YANDEX_DISK_FOLDER=warehouse-app-data
+YANDEX_DB_FILENAME=warehouse_app_db.json
+BOOTSTRAP_ADMIN_USERNAME=admin
+BOOTSTRAP_ADMIN_PASSWORD=change_me_now
